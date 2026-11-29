@@ -1,6 +1,7 @@
 import { sortPosts, allCoreContent } from 'pliny/utils/contentlayer'
 import { allBlogs } from 'contentlayer/generated'
 import Main from './Main'
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 export default async function Page() {
   const sortedPosts = sortPosts(allBlogs)

@@ -7,20 +7,23 @@ interface Project {
 
 const projectsData: Project[] = [
   {
-    title: 'A Search Engine',
-    description: `What if you could look up any information in the world? Webpages, images, videos
-    and more. Google has many features to help you find exactly what you're looking
-    for.`,
-    imgSrc: '/static/images/google.png',
-    href: 'https://www.google.com',
+    title: 'Shekinah Cloud Mission "Школа Духа"',
+    description: `«Ибо никто не может положить другого основания, кроме положенного, которое есть Иисус Христос» (1 Кор. 3:11)
+    Миссия «Шехина» Казахстан. Основанная на учении Иисуса Христа и школы Берта Кленденнена «The School of Christ International». Все серии уроков — конспекты, видео, аудио.
+
+
+`,
+    imgSrc: '/static/images/sock.jpg',
+    href: 'https://citadel-school.pages.dev',
   },
   {
-    title: 'The Time Machine',
-    description: `Imagine being able to travel back in time or to the future. Simple turn the knob
-    to the desired date and press "Go". No more worrying about lost keys or
-    forgotten headphones with this simple yet affordable solution.`,
-    imgSrc: '/static/images/time-machine.jpg',
-    href: '/blog/the-time-machine',
+    title: 'ЦИТАДЕЛЬ ДУХА',
+    description: `Где Божественное присутствие встречается с технологиями будущего.
+    Цифровая архитектура на фундаменте вечных истин
+    Глобальная миссия по распространению цифрового света.
+    Мы строим отказоустойчивые облачные системы, служащие вечным истинам.`,
+    imgSrc: '/static/images/Cross.jpeg',
+    href: 'https://citadel-spirit.pages.dev',
   },
 ]
 

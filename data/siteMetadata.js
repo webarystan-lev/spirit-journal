@@ -1,28 +1,28 @@
 /** @type {import("pliny/config").PlinyConfig } */
 const siteMetadata = {
-  title: 'Next.js Starter Blog',
-  author: 'Tails Azimuth',
-  headerTitle: 'TailwindBlog',
-  description: 'A blog created with Next.js and Tailwind.css',
-  language: 'en-us',
+  title: 'Spirit Lournal',
+  author: 'Lev Dessyatykh',
+  headerTitle: 'SpiritJournal',
+  description: 'Где Божественное присутствие встречается с технологиями будущего. Мы созидаем цифровую архитектуру на фундаменте вечных истин. «Искусственный Интеллект может дать ответы всему миру, но только в "Школе Христа" мы учимся правильно задавать вопросы».',
+  language: 'ru-RU',
   theme: 'system', // system, dark or light
-  siteUrl: 'https://tailwind-nextjs-starter-blog.vercel.app',
-  siteRepo: 'https://github.com/timlrx/tailwind-nextjs-starter-blog',
+  siteUrl: 'https://spiritjournal.vercel.app',
+  siteRepo: 'https://github.com/webarystan-lev/tailwind-nextjs-starter-blog',
   siteLogo: `${process.env.BASE_PATH || ''}/static/images/logo.png`,
   socialBanner: `${process.env.BASE_PATH || ''}/static/images/twitter-card.png`,
-  mastodon: 'https://mastodon.social/@mastodonuser',
-  email: 'address@yoursite.com',
-  github: 'https://github.com',
-  x: 'https://twitter.com/x',
+  mastodon: 'https://mastodon.social/@WebArystan',
+  email: 'wds.webarystan@gmail.com',
+  github: 'https://github.com/webarystan-lev/',
+  x: 'https://x.com/WebArystan',
   // twitter: 'https://twitter.com/Twitter',
   facebook: 'https://facebook.com',
-  youtube: 'https://youtube.com',
+  youtube: 'https://youtube.com/agapelev/',
   linkedin: 'https://www.linkedin.com',
   threads: 'https://www.threads.net',
   instagram: 'https://www.instagram.com',
-  medium: 'https://medium.com',
-  bluesky: 'https://bsky.app/',
-  locale: 'en-US',
+  medium: 'https://medium.com/@agapelev',
+  bluesky: 'https://bsky.app/profile/agapelev.bsky.social',
+  locale: 'ru-RU',
   // set to true if you want a navbar fixed to the top
   stickyNav: false,
   analytics: {
@@ -81,7 +81,7 @@ const siteMetadata = {
       // example: https://giscus.app/themes/custom_example.css
       themeURL: '',
       // This corresponds to the `data-lang="en"` in giscus's configurations
-      lang: 'en',
+      lang: 'ru',
     },
   },
   search: {

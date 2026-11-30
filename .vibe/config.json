@@ -1,0 +1,58 @@
+{
+  "projectName": "Spirit Journal",
+  "projectType": "nextjs-blog",
+  "framework": "nextjs",
+  "language": "typescript",
+  "styling": "tailwind",
+  "version": "2.4.0",
+  "description": "Modern blog platform built with Next.js 15, Tailwind CSS, and Contentlayer",
+  "rootPath": "/home/lev/Проекты/GitHub-webaristan@gmail.com/spirit-journal",
+  "gitRemote": "https://github.com/webarystan-lev/spirit-journal.git",
+  "deployTarget": "vercel",
+  "features": {
+    "appRouter": true,
+    "mdx": true,
+    "contentlayer": true,
+    "tailwind": true,
+    "darkMode": true,
+    "i18n": false
+  },
+  "scripts": {
+    "dev": "npm run dev",
+    "build": "npm run build",
+    "lint": "npm run lint",
+    "serve": "npm run serve"
+  },
+  "directories": {
+    "app": "app",
+    "components": "components",
+    "layouts": "layouts",
+    "data": "data",
+    "public": "public",
+    "content": "data/blog"
+  },
+  "dependencies": {
+    "next": "15.5.12",
+    "react": "^19.2.4",
+    "contentlayer": "0.5.8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5.6.3"
+  },
+  "vibeSettings": {
+    "model": "mistral-large",
+    "maxTokens": 4096,
+    "temperature": 0.7,
+    "topP": 0.9,
+    "autoCommit": false,
+    "autoPush": false
+  },
+  "workflow": {
+    "preCommit": [
+      "npm run lint"
+    ],
+    "prePush": [
+      "npm run build"
+    ]
+  },
+  "notes": "Project has had React Hydration Error issues - all fixed with suppressHydrationWarning on date formatting and theme detection. Ready for Vercel deployment."
+}

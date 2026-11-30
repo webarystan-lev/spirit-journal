@@ -1,0 +1,8 @@
+# netlify.toml — конфигурация сборки Spirit Journal (TailwindBlog 2.0 + Next.js 15)
+[build]
+  command = "yarn build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+  ENABLE_COREPACK = "1"

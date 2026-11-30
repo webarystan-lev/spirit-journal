@@ -2,6 +2,9 @@
   "name": "spirit-journal",
   "version": "2.4.0",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "start": "next dev",
     "dev": "cross-env INIT_CWD=$PWD next dev",
@@ -9,7 +12,8 @@
     "serve": "next start",
     "analyze": "cross-env ANALYZE=true next build",
     "lint": "next lint --fix --dir pages --dir app --dir components --dir lib --dir layouts --dir scripts",
-    "prepare": "husky"
+    "deploy:netlify": "netlify deploy --prod",
+    "prepare": "husky || true"
   },
   "dependencies": {
     "@headlessui/react": "2.2.9",
